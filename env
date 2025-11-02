@@ -1,0 +1,13 @@
+CI_ENVIRONMENT = development
+
+#--------------------------------------------------------------------
+# DATABASE CONFIGURATION
+#--------------------------------------------------------------------
+
+database.default.hostname = localhost
+database.default.database = student_information
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 3306
